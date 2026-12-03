@@ -1,16 +1,72 @@
-## Hi there 👋
+<img src="avatar.png" align="right" width="230" alt="avatar">
 
-<!--
-**bhumikasonkar23/bhumikasonkar23** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi there, I'm Bhumika 👋
 
-Here are some ideas to get you started:
+AI Evaluation Engineer | B.Tech + M.Tech Graduate | Passionate about building and testing reliable software and AI systems.
+Skilled in **AI Benchmarking**, **Python**, **JavaScript**, **React.js**, **Node.js**, and **MongoDB**, with a strong focus on **quality analysis**, **API development**, and **clean code**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+- 🔭 Currently working on **AI benchmark and system evaluation**
+- 🌱 Exploring **System Design**, **Testing**, **LLMs**, and **Scalable Architectures**
+- 💬 Ask me about **AI evaluation**, **frontend design**, **backend logic**, **RESTful APIs**, and **debugging**
+- 🧠 Familiar with **Agile**, **SDLC**, **Test-Driven Development (TDD)** and **Terminus 2, 3 and 4** benchmark systems
+- ⚡ Fun fact: I love finding the exact place where a system goes wrong
+
+---
+
+## 🛠️ Skills & Technologies
+
+**💻 Programming Languages**
+- Python, JavaScript, C++, Bash, SQL
+
+**🎨 Frontend**
+- HTML5, CSS3, React.js, Bootstrap
+
+**⚙️ Backend**
+- Node.js, Express.js
+
+**🗄️ Databases**
+- MySQL, MongoDB
+
+**🤖 AI & Evaluation**
+- Benchmark Evaluation, Model Output Review, Failure Analysis, Prompt Testing
+
+**🧰 Tools & Platforms**
+- Git, GitHub, Linux, Visual Studio Code, Postman
+
+**🧪 Testing & QA**
+- Manual Testing, Functional Testing, Regression Testing, Cross-Browser Testing
+
+**🔑 Core Concepts**
+- Responsive Web Design
+- RESTful API Development
+- MVC Architecture
+- UI/UX Principles
+- System Design & Scalable Architecture
+
+---
+
+## 🎓 Education
+
+- **M.Tech** – Master of Technology
+- **B.Tech** – Bachelor of Technology
+
+---
+
+## 🎯 Current Goals
+
+- 🚀 Enhance full stack skills with Next.js and TypeScript
+- ☁️ Learn Cloud Deployment (AWS & Docker)
+- 🤖 Go deeper into LLM evaluation and AI agent benchmarking
+- 🧩 Contribute to open source projects
+
+---
+
+## 📫 Let's Connect
+
+[LinkedIn](https://www.linkedin.com/in/YOUR_LINKEDIN) | [Email](mailto:YOUR_EMAIL)
+
+⭐ *Always learning, always growing.*

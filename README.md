@@ -1,4 +1,4 @@
-<img src="avatar.png" align="right" width="230" alt="avatar">
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" align="right" width="230" alt="coding gif">
 
 # Hi there, I'm Bhumika 👋
 
